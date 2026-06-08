@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lavanya Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="toggle-btn" onclick="toggleMode()">🌙 Dark Mode</button>
+
+<header>
+    <h1 id="typing"></h1>
+    <p>Full Stack Developer | Student</p>
+
+        <a href="#projects" class="btn">
+            View Projects
+        </a>
+
+        <button class="btn" onclick="showWelcome()">
+            Hire Me
+        </button>
+    </div>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Computer Science student interested in
+        Full Stack Development, Web Development and Cyber Security.
+        I enjoy building innovative web applications and solving
+        real-world problems through technology.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <span>HTML</span>
+        <div class="bar">
+            <div class="fill html"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>CSS</span>
+        <div class="bar">
+            <div class="fill css"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar">
+            <div class="fill js"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>React</span>
+        <div class="bar">
+            <div class="fill react"></div>
+        </div>
+    </div>
+
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Waste Management System</h3>
+            <p>
+                A web application that helps communities track,
+                manage and reduce waste efficiently.
+            </p>
+
+            <button onclick="projectInfo('Waste Management System')">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Cyber Attack Detection</h3>
+            <p>
+                A security application that detects phishing
+                websites and cyber threats.
+            </p>
+
+            <button onclick="projectInfo('Cyber Attack Detection')">
+                View Details
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>
+                A responsive and modern portfolio website
+                showcasing skills and projects.
+            </p>
+
+            <button onclick="projectInfo('Portfolio Website')">
+                View Details
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="5" placeholder="Your Message"></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Lavanya Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
